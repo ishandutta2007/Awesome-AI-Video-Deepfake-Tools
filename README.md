@@ -67,6 +67,7 @@ The sector exhibits **high fragmentation with intense vertical competition**:
 | **[Colossyan](https://www.colossyan.com/)** | **~$40M–$50M Valuation** (~$28M Total Funding) | $47/mo (billed annually) or $59/mo (Professional) | **14-day free trial** + Starter tier: Up to 20 minutes/mo (standard NEO models only), Colossyan watermark, SCORM export disabled | Workplace learning and L&D focus, interactive video branching, auto-translation. |
 | **[Elai.io](https://elai.io/)** | **Acquired by Panopto** (~$1.3M Pre-Acq ARR) | $23/mo (billed annually) or $29/mo (Creator) | **Free forever plan**: 1 minute render credit pool total (account lifetime), max 3 slides per video, 60s speech/slide | PowerPoint-to-video conversion, custom avatar creation, 80+ stock avatars. |
 | **[Rephrase.ai](https://www.rephrase.ai/)** | **Acquired by Adobe** ($13.9M Prior Funding) | $25/mo (Personal baseline prior to acquisition) | **Free trial**: 3 trial video credits, link sharing only, watermark included | Digital avatars and personalized video marketing engines at scale (integrated into Adobe ecosystem). |
+| **[LobbyClip](https://www.lobbyclip.com/)** | Not publicly disclosed | US$4.99 per 480p video / US$8.99 per 720p video; no subscription | Free photo-layout preview; one conditional lifetime 3-second 480p trial for eligible Google accounts, during daily trial hours | Two uploaded photos become a 1–15-second AI duo clip; 480p/720p MP4, three aspect ratios. |
 
 ---
 
